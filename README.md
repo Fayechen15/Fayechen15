@@ -16,13 +16,16 @@ I'm a quantitative researcher working at the intersection of **data, education, 
 - Analyzed nationally representative data from the High School Longitudinal Study (HSLS:09)
 - Examined how students' math self-efficacy and gender relate to their later choice of a STEM major, using regression and hypothesis testing
 
+- **[Spam Email Classification](https://github.com/Fayechen15/spam-email-classification)**
+- Compared KNN, logistic regression, and linear/RBF SVMs tuned with 10-fold cross-validation; best model reached 90.2% test accuracy
+
 ## 💻 Skills & Tools
 | Area | Skills |
 |---|---|
 | Programming | Python, R |
 | Data Analysis | Pandas, NumPy, data visualization |
 | Statistics | Regression, correlation, hypothesis testing |
-| Machine Learning | Classification, KNN, Naive Bayes |
+| Machine Learning | KNN, Naive Bayes, logistic regression, SVM (linear & RBF), cross-validation, hyperparameter tuning (scikit-learn) |
 | Research Methods | Meta-analysis, systematic review, Qualitative Comparative Analysis (QCA) |
 | Tools | Jupyter Notebook, Google Colab, Git/GitHub |
 
