@@ -33,5 +33,4 @@ I'm a quantitative researcher working at the intersection of **data, education, 
 - AI and human–computer interaction
 
 ## 📫 Get in Touch
-- LinkedIn: [linkedin.com/in/your-profile](https://www.linkedin.com/in/your-profile)
-- Email: your.email@example.com
+- Email: fayechen1021@gmail.com
